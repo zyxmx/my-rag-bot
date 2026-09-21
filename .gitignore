@@ -1,0 +1,21 @@
+# 环境变量（真实 key 不要提交到 GitHub！）
+.env
+.venv/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 运行日志与学习笔记（不属于作品本体）
+qa_log.jsonl
+tasks/
+my_docs/
